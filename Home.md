@@ -1,2 +1,2 @@
 ### Welcome to my first wiki
-#####Hope your stay here is educational!
+##### Hope your stay here is educational!
